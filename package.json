@@ -1,0 +1,12 @@
+{
+  "name": "random-emoji-commit",
+  "version": "1.0.3",
+  "description": "Append a random emoji to your commit subject (prepare-commit-msg hook).",
+  "bin": {
+    "random-emoji-commit": "bin/cli.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["git", "commit", "emoji", "hook", "funny"],
+  "engines": { "node": ">=18" }
+}
