@@ -7,6 +7,14 @@
   },
   "type": "module",
   "license": "MIT",
-  "keywords": ["git", "commit", "emoji", "hook", "funny"],
-  "engines": { "node": ">=18" }
+  "keywords": [
+    "git",
+    "commit",
+    "emoji",
+    "hook",
+    "funny"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
 }
